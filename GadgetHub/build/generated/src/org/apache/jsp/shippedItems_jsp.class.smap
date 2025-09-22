@@ -1,0 +1,14 @@
+SMAP
+shippedItems_jsp.java
+JSP
+*S JSP
+*F
++ 0 shippedItems.jsp
+shippedItems.jsp
+*L
+1,14:44
+15:58,3
+16,31:61
+47:92,3
+48,8:95
+*E
